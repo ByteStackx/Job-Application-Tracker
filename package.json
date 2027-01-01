@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "mock:server": "json-server --watch db.json --port 5000"
+    "mock:server": "json-server --watch db.json --port 3000"
   },
   "dependencies": {
     "react": "^19.1.1",

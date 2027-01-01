@@ -35,7 +35,7 @@ export const Registration: React.FC = () => {
 
     if (!valid) return;
 
-    const newUser = { username: email, password };
+    const newUser = { email, password };
 
     try {
       const response = await fetch("http://localhost:3000/users", {

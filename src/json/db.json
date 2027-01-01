@@ -2,28 +2,33 @@
   "users": [
     {
       "id": "13b3",
-      "username": "ash@example.com",
+      "email": "ash@example.com",
       "password": "UserPass123"
     },
     {
       "id": "4d6c",
-      "username": "ash@example.com",
+      "email": "ash@example.com",
       "password": "uSERpASS123"
     },
     {
       "id": "b2d4",
-      "username": "Ash",
+      "email": "Ash",
       "password": "123"
     },
     {
       "id": "bf2c",
-      "username": "ash",
+      "email": "ash",
       "password": "aaaa"
     },
     {
       "id": "4b00",
-      "username": "user",
+      "email": "user",
       "password": "user"
+    },
+    {
+      "email": "your@email.com",
+      "password": "aaaaaaaa",
+      "id": "kciRTUTo0mI"
     }
   ],
   "jobs": [
@@ -67,5 +72,6 @@
       "dateApplied": "2025-08-15",
       "extraDetails": ""
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

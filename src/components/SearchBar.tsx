@@ -15,7 +15,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({ searchTerm, setSearchTerm 
         id="search"
         value={searchTerm}
         onChange={(e) => setSearchTerm(e.target.value)}
-        placeholder="Search jobs by company, role, or status..."
+        placeholder="Search jobs by company or role"
         className={styles.searchInput}
       />
 

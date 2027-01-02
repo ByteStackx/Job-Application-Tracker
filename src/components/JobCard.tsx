@@ -121,7 +121,7 @@ export const JobCard: React.FC<JobCardProps> = ({
                 Delete
               </button>
             </div>
-            <span className={styles.viewMore}>View details →</span>
+            <span className={styles.viewMore}>View details</span>
           </div>
         </>
       )}
